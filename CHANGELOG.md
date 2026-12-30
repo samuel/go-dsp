@@ -11,6 +11,8 @@ every push to `main`.
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-30
+
 The first tagged release of the module as `samuelks.com/dsp`. It requires
 Go 1.27.
 
@@ -106,4 +108,5 @@ Go 1.27.
 - `cmd/dspviz`: one command line over both analyses, with `filter` and
   `signal` subcommand groups and a local interactive page.
 
-[Unreleased]: https://github.com/samuel/go-dsp/commits/main
+[Unreleased]: https://github.com/samuel/go-dsp/compare/v0.1.0...main
+[0.1.0]: https://github.com/samuel/go-dsp/releases/tag/v0.1.0
